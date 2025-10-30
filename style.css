@@ -1,0 +1,41 @@
+body{
+    text-align:center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0f0;
+}
+h1{
+    margin-bottom: 20px;
+}
+#semaforo{
+    width: 100px;
+    background-color: #222;
+    padding: 20px;
+    margin: 0 auto 20px auto;
+    border-radius: 20px;
+}
+.luz{
+    width: 60px;
+    height: 60px;
+    margin: 15px auto;
+    border-radius: 50%;
+    background-color: #444;
+    transition: background-color 0.3s;
+}
+
+#botoes button{
+    margin: 5px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#BtnVermelho {background-color: red;}
+#BtnAmarela {background-color: yellow;}
+#BtnVerde {background-color: green;}
+#BtnAuto {background-color: rgb(0, 89, 255);}
+#BtnParar {background-color: #00ffbf(141, 0, 0);}
+
+.acesa.vermelha {background-color: red;}
+.acesa.Amarela {background-color: yellow;}
+.acesa.verde {background-color: green;}
